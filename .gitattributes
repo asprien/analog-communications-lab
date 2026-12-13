@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: MIT
+*.py text eol=lf
+*.grc text eol=lf
+*.md text eol=lf
+*.png binary
+# Preserve historical CSV bytes, including their original CRLF terminators.
+results/historical/*.csv -text whitespace=cr-at-eol

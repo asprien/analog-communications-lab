@@ -1,0 +1,108 @@
+{
+  "kind": "local historical verification",
+  "snr": [
+    {
+      "snr_db": 14.435251593475451,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190380530196836,
+      "error_power": 6.911279030632096e-06,
+      "mode": "AM",
+      "nominal_input_db": 20,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": 3.8042913316759885,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190380530196836,
+      "error_power": 7.991981195752405e-05,
+      "mode": "AM",
+      "nominal_input_db": 10,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": -2.535503106606756,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190380530196836,
+      "error_power": 0.00034405977199441893,
+      "mode": "AM",
+      "nominal_input_db": 5,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": -10.552064381792745,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190380530196836,
+      "error_power": 0.002179164547000842,
+      "mode": "AM",
+      "nominal_input_db": 0,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": 25.420943272269334,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190283074547226,
+      "error_power": 5.507912772278865e-07,
+      "mode": "FM",
+      "nominal_input_db": 20,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": 15.19664504684174,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190283074547226,
+      "error_power": 5.799851531548093e-06,
+      "mode": "FM",
+      "nominal_input_db": 10,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": 0.9203680439667421,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190283074547226,
+      "error_power": 0.0001552546357456507,
+      "mode": "FM",
+      "nominal_input_db": 5,
+      "difference_db": 0.0
+    },
+    {
+      "snr_db": -13.3192875226426,
+      "lag_samples": 0,
+      "compared_samples": 1690209,
+      "reference_power": 0.00019190283074547226,
+      "error_power": 0.004121071345878354,
+      "mode": "FM",
+      "nominal_input_db": 0,
+      "difference_db": 0.0
+    }
+  ],
+  "welch": {
+    "max_frequency_error_khz": 0.0,
+    "max_power_error_db": 1.2789769243681803e-13,
+    "window": "symmetric Hann",
+    "detrend": false,
+    "scaling": "spectrum",
+    "nperseg": 32768,
+    "noverlap": 16384
+  },
+  "date": "2026-12-13",
+  "waveforms_distributed": false,
+  "summaries": [
+    {
+      "path": "results/historical/snr_validation.csv",
+      "sha256": "908f23a5807017b156e35146d4a90a77cb77ac33d94bb4f01b37e57c86826b8b",
+      "source_copy": "unchanged numerical measurement summary"
+    },
+    {
+      "path": "results/historical/welch_spectrum.csv",
+      "sha256": "66e721df98cc10c01cc4dc68922d27607d638137340cf62d76109de27f2ea7d4",
+      "source_copy": "unchanged numerical measurement summary"
+    }
+  ]
+}

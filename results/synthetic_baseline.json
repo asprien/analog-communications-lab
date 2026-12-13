@@ -1,0 +1,177 @@
+{
+  "kind": "synthetic",
+  "gnuradio": "3.10.12.0",
+  "fixture": {
+    "kind": "synthetic",
+    "duration_s": 3.0,
+    "audio_rate_hz": 48000,
+    "iq_rate_hz": 125000,
+    "audio_peak": 0.95513916015625,
+    "message_tones_hz": [
+      1400,
+      2600,
+      4200
+    ],
+    "beat_pair_separation_hz": 5.8,
+    "note": "No historical waveform is reconstructed by these fixtures."
+  },
+  "snr": [
+    {
+      "snr_db": 25.117751433843537,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468846618054474,
+      "error_power": 7.838521151265367e-06,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "AM",
+      "nominal_input_db": 20
+    },
+    {
+      "snr_db": 36.66454249089388,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468090419666477,
+      "error_power": 5.489618117001307e-07,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "FM",
+      "nominal_input_db": 20
+    },
+    {
+      "snr_db": 13.949415775084702,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468846618054474,
+      "error_power": 0.00010258118235257534,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "AM",
+      "nominal_input_db": 10
+    },
+    {
+      "snr_db": 26.438872718823312,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468090419666477,
+      "error_power": 5.782413052351168e-06,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "FM",
+      "nominal_input_db": 10
+    },
+    {
+      "snr_db": 6.878075954136021,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468846618054474,
+      "error_power": 0.0005226388415354491,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "AM",
+      "nominal_input_db": 5
+    },
+    {
+      "snr_db": 11.676506755556627,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468090419666477,
+      "error_power": 0.0001731193877525319,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "FM",
+      "nominal_input_db": 5
+    },
+    {
+      "snr_db": -1.0877217891718172,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468846618054474,
+      "error_power": 0.0032717601384686357,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "AM",
+      "nominal_input_db": 0
+    },
+    {
+      "snr_db": -2.3781654671111605,
+      "lag_samples": 0,
+      "compared_samples": 134369,
+      "reference_power": 0.0025468090419666477,
+      "error_power": 0.004403651375292067,
+      "alignment": "zero lag: shared deterministic processing chain",
+      "mode": "FM",
+      "nominal_input_db": 0
+    }
+  ],
+  "am_tone": [
+    {
+      "m": 0.7,
+      "signed_envelope_rmse": 3.2152107339521975e-05,
+      "envelope_detector_rmse": 3.2152107339521975e-05,
+      "samples": 144000
+    },
+    {
+      "m": 1.0,
+      "signed_envelope_rmse": 4.593110764821297e-05,
+      "envelope_detector_rmse": 4.593110764821297e-05,
+      "samples": 144000
+    },
+    {
+      "m": 1.2,
+      "signed_envelope_rmse": 5.511568187905474e-05,
+      "envelope_detector_rmse": 0.12560712265138485,
+      "samples": 144000
+    }
+  ],
+  "fm_bandwidth": [
+    {
+      "deviation_hz": 9000,
+      "symmetric_98_hz": 19195.3125,
+      "symmetric_99_hz": 19593.75,
+      "carson_hz": 26400
+    },
+    {
+      "deviation_hz": 18000,
+      "symmetric_98_hz": 35601.5625,
+      "symmetric_99_hz": 38003.90625,
+      "carson_hz": 44400
+    },
+    {
+      "deviation_hz": 36000,
+      "symmetric_98_hz": 68800.78125,
+      "symmetric_99_hz": 71601.5625,
+      "carson_hz": 80400
+    }
+  ],
+  "bessel_lines": [
+    {
+      "order": -3,
+      "measured_amplitude": 0.11741219228762406,
+      "theory_amplitude": 0.11738012389601049
+    },
+    {
+      "order": -2,
+      "measured_amplitude": 0.6895460458165843,
+      "theory_amplitude": 0.689420909591403
+    },
+    {
+      "order": -1,
+      "measured_amplitude": 2.640490661402177,
+      "theory_amplitude": 2.6403035144696014
+    },
+    {
+      "order": 0,
+      "measured_amplitude": 4.590909295861135,
+      "theory_amplitude": 4.5911861193478
+    },
+    {
+      "order": 1,
+      "measured_amplitude": 2.640490684491024,
+      "theory_amplitude": 2.6403035144696014
+    },
+    {
+      "order": 2,
+      "measured_amplitude": 0.68954605476161,
+      "theory_amplitude": 0.689420909591403
+    },
+    {
+      "order": 3,
+      "measured_amplitude": 0.11741224034124766,
+      "theory_amplitude": 0.11738012389601049
+    }
+  ]
+}

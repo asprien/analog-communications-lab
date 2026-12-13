@@ -1,0 +1,38 @@
+# SPDX-License-Identifier: MIT
+# Local environment and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
+*.bak
+# GRC generated programs and artifacts
+build/
+flowgraphs/*.py
+flowgraphs/*.py.block.yml
+flowgraphs/.*
+*.grc.bak
+# Reproducible fixtures, audio and large sample streams
+data/
+results/generated/
+*.wav
+*.cfile
+*.iq
+*.bin
+*.raw
+# Academic reports and archives must not enter this repository
+*.pdf
+*.zip
+*.tar
+*.gz
+# Credentials and local settings
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,149 @@
+[
+  {
+    "flowgraph": "am_receiver",
+    "block": "blocks_wavfile_source_0",
+    "old_basename": "640-test_000.wav",
+    "new_expression": "lab_root + '/data/generated/am_iq.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "audio_capture",
+    "block": "blocks_wavfile_sink_0",
+    "old_basename": "ses_kaydi.wav",
+    "new_expression": "lab_root + '/results/generated/captured_audio.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "audio_analysis",
+    "block": "blocks_wavfile_source_0",
+    "old_basename": "ses_kaydi.wav",
+    "new_expression": "lab_root + '/data/generated/message.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "am_message",
+    "block": "blocks_file_sink_0",
+    "old_basename": "AM_full_m070.cfile",
+    "new_expression": "lab_root + '/results/generated/AM_full_m' + format(int(round(m*100)), '03d') + '.cfile'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "am_message",
+    "block": "blocks_wavfile_sink_0",
+    "old_basename": "AM_demod_m070.wav",
+    "new_expression": "lab_root + '/results/generated/AM_demod_m' + format(int(round(m*100)), '03d') + '.wav'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "am_message",
+    "block": "blocks_wavfile_source_0",
+    "old_basename": "ses_kaydi.wav",
+    "new_expression": "lab_root + '/data/generated/message.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "fm_message",
+    "block": "blocks_file_sink_0",
+    "old_basename": "FM_full_d36000.cfile",
+    "new_expression": "lab_root + '/results/generated/FM_full_d' + format(int(delta_f), '05d') + '.cfile'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "fm_message",
+    "block": "blocks_wavfile_sink_0",
+    "old_basename": "FM_demod_d36000.wav",
+    "new_expression": "lab_root + '/results/generated/FM_demod_d' + format(int(delta_f), '05d') + '.wav'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "fm_message",
+    "block": "blocks_wavfile_source_0",
+    "old_basename": "ses_kaydi.wav",
+    "new_expression": "lab_root + '/data/generated/message.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "noise_reference",
+    "block": "blocks_file_sink_0",
+    "old_basename": "A5_FM_clean.cfile",
+    "new_expression": "lab_root + '/results/generated/A5_FM_clean.cfile'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "noise_reference",
+    "block": "blocks_file_sink_1",
+    "old_basename": "A5_AM_clean.cfile",
+    "new_expression": "lab_root + '/results/generated/A5_AM_clean.cfile'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "noise_reference",
+    "block": "blocks_file_sink_2",
+    "old_basename": "A5_AM_noisy_snr0.cfile",
+    "new_expression": "lab_root + '/results/generated/A5_AM_noisy_snr0.cfile'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "noise_reference",
+    "block": "blocks_wavfile_sink_0",
+    "old_basename": "A5_AM_clean_ref.wav",
+    "new_expression": "lab_root + '/results/generated/A5_AM_clean_ref.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "noise_reference",
+    "block": "blocks_wavfile_sink_0_0",
+    "old_basename": "A5_FM_clean_ref.wav",
+    "new_expression": "lab_root + '/results/generated/A5_FM_clean_ref.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "noise_reference",
+    "block": "blocks_wavfile_source_0",
+    "old_basename": "ses_kaydi.wav",
+    "new_expression": "lab_root + '/data/generated/message.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "noise_comparison",
+    "block": "blocks_file_sink_0",
+    "old_basename": "A5_FM_clean.cfile",
+    "new_expression": "lab_root + '/results/generated/A5_FM_clean.cfile'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "noise_comparison",
+    "block": "blocks_file_sink_1",
+    "old_basename": "A5_AM_clean.cfile",
+    "new_expression": "lab_root + '/results/generated/A5_AM_clean.cfile'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "noise_comparison",
+    "block": "blocks_file_sink_2",
+    "old_basename": "A5_AM_noisy_snr0.cfile",
+    "new_expression": "lab_root + '/results/generated/A5_AM_noisy_snr0.cfile'",
+    "state": "disabled"
+  },
+  {
+    "flowgraph": "noise_comparison",
+    "block": "blocks_wavfile_sink_0",
+    "old_basename": "am_snr20.wav",
+    "new_expression": "lab_root + '/results/generated/am_snr' + str(int(snr_db)) + '.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "noise_comparison",
+    "block": "blocks_wavfile_sink_0_0",
+    "old_basename": "fm_snr20.wav",
+    "new_expression": "lab_root + '/results/generated/fm_snr' + str(int(snr_db)) + '.wav'",
+    "state": "enabled"
+  },
+  {
+    "flowgraph": "noise_comparison",
+    "block": "blocks_wavfile_source_0",
+    "old_basename": "ses_kaydi.wav",
+    "new_expression": "lab_root + '/data/generated/message.wav'",
+    "state": "enabled"
+  }
+]

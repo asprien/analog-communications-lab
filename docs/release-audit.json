@@ -1,0 +1,457 @@
+{
+  "date": "2026-12-13",
+  "candidate": "v1.0.0 (unreleased)",
+  "environment": {
+    "os": "Ubuntu 26.04.1 LTS",
+    "gnuradio": "3.10.12.0",
+    "python": "3.14.4",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.7+dfsg1",
+    "pyyaml": "6.0.3"
+  },
+  "checks": [
+    {
+      "name": "source and archive preservation",
+      "status": "PASS",
+      "checked_files_including_archive": 56,
+      "changed_files": 0
+    },
+    {
+      "name": "source DSP blocks, parameters, states and connections retained",
+      "status": "PASS",
+      "graphs": 10
+    },
+    {
+      "name": "all source/sink paths portable",
+      "status": "PASS",
+      "fields": 21
+    },
+    {
+      "name": "GRC GUI open and validation",
+      "status": "PASS",
+      "graphs": 10
+    },
+    {
+      "name": "GRC GUI and portable-copy compile",
+      "status": "PASS",
+      "graphs": 10
+    },
+    {
+      "name": "finite synthetic headless runtime",
+      "status": "PASS",
+      "graphs": 9
+    },
+    {
+      "name": "Qt offscreen event processing and stop",
+      "status": "PASS",
+      "graphs": [
+        "am_tone",
+        "fm_tone",
+        "fm_bessel",
+        "audio_analysis"
+      ],
+      "duration_per_graph_s": 0.5
+    },
+    {
+      "name": "tests with generated outputs",
+      "status": "PASS",
+      "tests_run": 8,
+      "skipped": 0
+    },
+    {
+      "name": "portable-copy tests with generated outputs",
+      "status": "PASS",
+      "tests_run": 8,
+      "skipped": 0,
+      "conditions": [
+        "path with spaces",
+        "unrelated current directory",
+        "empty HOME/config/state",
+        "new system-site-packages venv"
+      ]
+    },
+    {
+      "name": "portable-copy numerical agreement",
+      "status": "PASS",
+      "max_snr_difference_db": 6.22109089931655e-06,
+      "snr_tolerance_db": 0.001,
+      "bandwidth_and_bessel_equal": true
+    },
+    {
+      "name": "exact synthetic JSON equality",
+      "status": "FAIL",
+      "detail": "One AM 20 dB output SNR differs by about 6.22e-6 dB; byte/bit identity is not achieved. Numerical tolerances pass. Cause of last-bit variation was not isolated."
+    },
+    {
+      "name": "historical SNR recomputation",
+      "status": "PASS",
+      "pairs": 8,
+      "max_snr_difference_db": 0.0
+    },
+    {
+      "name": "historical Welch recomputation",
+      "status": "PASS",
+      "max_power_difference_db": 1.2789769243681803e-13
+    },
+    {
+      "name": "emitted noise WAV headers and suffixes",
+      "status": "PASS",
+      "files": 10,
+      "format": "mono PCM16, 48 kHz; one .wav suffix"
+    },
+    {
+      "name": "README and documentation local links",
+      "status": "PASS"
+    },
+    {
+      "name": "known identifying text and PNG metadata review",
+      "status": "PASS",
+      "detail": "No source owner name, student number, local username or personal absolute path found in distributable content. All four PNGs visually reviewed."
+    },
+    {
+      "name": "third-party runtime notice preservation",
+      "status": "PASS",
+      "detail": "Original generated GPL programs not redistributed; generated files retain notices. MIT scope is explicit."
+    },
+    {
+      "name": "physical microphone and audio playback",
+      "status": "BLOCKED",
+      "detail": "No physical I/O test performed"
+    },
+    {
+      "name": "historical FM speech bandwidth remeasurement",
+      "status": "BLOCKED",
+      "detail": "Full IQ recordings absent"
+    },
+    {
+      "name": "second GNU Radio version / other OS",
+      "status": "BLOCKED"
+    },
+    {
+      "name": "fresh OS / isolated binary dependencies",
+      "status": "BLOCKED",
+      "detail": "Uses installed system GNU Radio bindings"
+    },
+    {
+      "name": "public publication",
+      "status": "BLOCKED",
+      "detail": "Academic assessment completion required by owner"
+    }
+  ],
+  "checks_scope": "Initial preparation evidence; latest results are in final_prepublication_audit.",
+  "final_prepublication_audit": {
+    "date": "2026-12-13",
+    "scope": "44 distributable files; final documentation and license-clarity review",
+    "checks": [
+      {
+        "id": "DIST_44",
+        "status": "PASS",
+        "detail": "Reviewed all 44 staged source files; no added feature or experiment-code change. 25 engineering source/data/image files unchanged."
+      },
+      {
+        "id": "CLEAN_REPRODUCTION",
+        "status": "PASS",
+        "detail": "Two complete synthetic runs from distributable files in a path with spaces, empty HOME/config/state, system-site-packages venv and unrelated working directory; nine finite graphs per run."
+      },
+      {
+        "id": "UNIT_INTEGRATION",
+        "status": "PASS",
+        "runs": 2,
+        "tests_each": 8,
+        "skips": 0
+      },
+      {
+        "id": "GRC_COMPILE",
+        "status": "PASS",
+        "graphs": 10
+      },
+      {
+        "id": "GRC_OPEN",
+        "status": "PASS",
+        "detail": "Ten GTK3 GRC pages opened and validated; two canvases exported. README direct GRC command also opened the receiver under Xvfb."
+      },
+      {
+        "id": "README_GUI_COMMANDS",
+        "status": "PASS",
+        "detail": "fm_bessel and am_tone --modulation 1.2 launched with offscreen Qt and automatic window closure; no physical I/O."
+      },
+      {
+        "id": "JSON_BYTES_EXACT",
+        "status": "FAIL",
+        "detail": "All three comparisons differ: baseline/run1, baseline/run2 and run1/run2."
+      },
+      {
+        "id": "JSON_PARSED_EXACT",
+        "status": "FAIL",
+        "detail": "Differences are in AM SNR and corresponding error power, rather than JSON formatting alone."
+      },
+      {
+        "id": "JSON_NUMERICAL_TOLERANCE",
+        "status": "PASS",
+        "max_snr_difference_db": 1.0008895211299773e-05,
+        "policy": {
+          "snr_absolute_tolerance_db": 0.001,
+          "power_relative_tolerance": 0.001,
+          "power_absolute_tolerance": 1e-12,
+          "all_other_fields": "exact values, schema, ordering, types and counts; all numeric values finite"
+        }
+      },
+      {
+        "id": "README_LINKS_IMAGES",
+        "status": "PASS",
+        "detail": "All 15 README links are local and resolve, including all four images. Images decoded and visually reviewed; metadata contains no known identifying text."
+      },
+      {
+        "id": "PLOT_PIXELS",
+        "status": "PASS",
+        "detail": "Both historical plots regenerate to identical pixels from unchanged CSVs."
+      },
+      {
+        "id": "CANVAS_PIXELS_EXACT",
+        "status": "FAIL",
+        "detail": "Both GRC canvas exports retain their dimensions, topology and values but text appearance/colour differs. Pixel-identical rendering is not achieved; no asset replacement was made."
+      },
+      {
+        "id": "CANVAS_CONTENT_READABILITY",
+        "status": "PASS",
+        "detail": "Original and fresh exports visually inspected. Blocks, connections, rates and parameters agree and are readable."
+      },
+      {
+        "id": "HISTORICAL_SYNTHETIC_SEPARATION",
+        "status": "PASS",
+        "detail": "Historical README table matches preserved CSV. Historical plots are labelled historical; synthetic baseline and generated JSON are labelled synthetic and stored separately."
+      },
+      {
+        "id": "HISTORICAL_SNR",
+        "status": "PASS",
+        "pairs": 8,
+        "max_difference_db": 0.0
+      },
+      {
+        "id": "HISTORICAL_WELCH",
+        "status": "PASS",
+        "max_frequency_error_khz": 0.0,
+        "max_power_error_db": 1.2789769243681803e-13,
+        "window": "symmetric Hann",
+        "detrend": false,
+        "scaling": "spectrum",
+        "nperseg": 32768,
+        "noverlap": 16384
+      },
+      {
+        "id": "LICENSE_MAPPING",
+        "status": "PASS",
+        "counts": {
+          "MIT": 17,
+          "GPL-3.0-or-later": 3,
+          "CC-BY-4.0": 21,
+          "license_texts_and_notices": 3
+        },
+        "detail": "Three previously implicit configuration licenses now have MIT SPDX comments; no original numerical data headers changed."
+      },
+      {
+        "id": "LICENSE_TEXTS",
+        "status": "PASS",
+        "detail": "GPL text matches the installed canonical GPL-3 text. CC BY text matches SPDX license-list-data. MIT terms checked against the OSI source."
+      },
+      {
+        "id": "PRIVACY_PORTABILITY_SIZE",
+        "status": "PASS",
+        "detail": "No known owner/student/instructor identifiers, personal absolute paths, private keys or common credential patterns found in distributable content. All 21 GRC path fields portable, no symlinks or source recordings, each file below 5 MiB."
+      },
+      {
+        "id": "ORIGINAL_PRESERVATION",
+        "status": "PASS",
+        "files_including_archive": 56,
+        "changed": 0
+      },
+      {
+        "id": "EXTERNAL_FAQ_LINK",
+        "status": "BLOCKED",
+        "detail": "GNU Radio licensing FAQ in docs/licensing.md returned HTTP 403 to automated retrieval. README has no external links."
+      },
+      {
+        "id": "FRESH_OS_INSTALL",
+        "status": "BLOCKED",
+        "detail": "Apt installation commands were reviewed, not executed. Clean-copy runs reuse system GNU Radio/Qt/GTK and numerical binary packages."
+      },
+      {
+        "id": "PHYSICAL_AUDIO",
+        "status": "BLOCKED",
+        "detail": "Microphone capture, loudspeaker output and subjective listening not tested."
+      },
+      {
+        "id": "ALTERNATE_RUNTIME",
+        "status": "BLOCKED",
+        "detail": "No second GNU Radio version or other OS tested."
+      },
+      {
+        "id": "HISTORICAL_PUBLIC_REPRODUCTION",
+        "status": "BLOCKED",
+        "detail": "Private voice and third-party RF inputs are excluded. Full FM speech IQ recordings for bandwidth remeasurement are absent."
+      },
+      {
+        "id": "INDEPENDENT_RIGHTS_PROOF",
+        "status": "BLOCKED",
+        "detail": "Ownership of supplied designs and derived numerical measurements cannot be independently authenticated. No excluded RF/speech/teaching material is licensed by this repository."
+      },
+      {
+        "id": "PUBLIC_PUBLICATION",
+        "status": "BLOCKED",
+        "detail": "Academic assessment must finish; no commit, tag, remote, push or release authorized."
+      }
+    ],
+    "json_comparisons": [
+      {
+        "comparison": "baseline/run1",
+        "exact_json_bytes": "FAIL",
+        "exact_parsed_values": "FAIL",
+        "numerical_tolerance": "PASS",
+        "differences": [
+          {
+            "pointer": "/snr/0/snr_db",
+            "reference": 25.117751433843537,
+            "actual": 25.117757654934437,
+            "absolute_difference": 6.22109089931655e-06,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/0/error_power",
+            "reference": 7.838521151265367e-06,
+            "actual": 7.838509922912318e-06,
+            "absolute_difference": 1.1228353048910048e-11,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "comparison": "baseline/run2",
+        "exact_json_bytes": "FAIL",
+        "exact_parsed_values": "FAIL",
+        "numerical_tolerance": "PASS",
+        "differences": [
+          {
+            "pointer": "/snr/0/snr_db",
+            "reference": 25.117751433843537,
+            "actual": 25.117758442171887,
+            "absolute_difference": 7.008328349655812e-06,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/0/error_power",
+            "reference": 7.838521151265367e-06,
+            "actual": 7.838508502040482e-06,
+            "absolute_difference": 1.2649224885168424e-11,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/2/snr_db",
+            "reference": 13.949415775084702,
+            "actual": 13.949405766189491,
+            "absolute_difference": 1.0008895211299773e-05,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/2/error_power",
+            "reference": 0.00010258118235257534,
+            "actual": 0.00010258141876485569,
+            "absolute_difference": 2.3641228035008004e-10,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "comparison": "run1/run2",
+        "exact_json_bytes": "FAIL",
+        "exact_parsed_values": "FAIL",
+        "numerical_tolerance": "PASS",
+        "differences": [
+          {
+            "pointer": "/snr/0/snr_db",
+            "reference": 25.117757654934437,
+            "actual": 25.117758442171887,
+            "absolute_difference": 7.872374503392621e-07,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/0/error_power",
+            "reference": 7.838509922912318e-06,
+            "actual": 7.838508502040482e-06,
+            "absolute_difference": 1.4208718362583757e-12,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/2/snr_db",
+            "reference": 13.949415775084702,
+            "actual": 13.949405766189491,
+            "absolute_difference": 1.0008895211299773e-05,
+            "within_tolerance": true
+          },
+          {
+            "pointer": "/snr/2/error_power",
+            "reference": 0.00010258118235257534,
+            "actual": 0.00010258141876485569,
+            "absolute_difference": 2.3641228035008004e-10,
+            "within_tolerance": true
+          }
+        ]
+      }
+    ],
+    "license_by_file": {
+      "MIT": [
+        ".gitattributes",
+        ".gitignore",
+        "flowgraphs/am_message.grc",
+        "flowgraphs/am_receiver.grc",
+        "flowgraphs/am_tone.grc",
+        "flowgraphs/audio_analysis.grc",
+        "flowgraphs/audio_capture.grc",
+        "flowgraphs/fm_bessel.grc",
+        "flowgraphs/fm_message.grc",
+        "flowgraphs/fm_tone.grc",
+        "flowgraphs/noise_comparison.grc",
+        "flowgraphs/noise_reference.grc",
+        "requirements.txt",
+        "scripts/analyze.py",
+        "scripts/generate_inputs.py",
+        "scripts/plot_results.py",
+        "tests/test_lab.py"
+      ],
+      "GPL-3.0-or-later": [
+        "scripts/export_flowgraphs.py",
+        "scripts/reproduce.py",
+        "scripts/run_flowgraph.py"
+      ],
+      "CC-BY-4.0": [
+        "CHANGELOG.md",
+        "README.md",
+        "assets/am_receiver.png",
+        "assets/historical_snr.png",
+        "assets/historical_spectrum.png",
+        "assets/noise_comparison.png",
+        "docs/licensing.md",
+        "docs/path-audit.json",
+        "docs/release-audit.json",
+        "docs/release-report.md",
+        "docs/reproduction.md",
+        "docs/theory.md",
+        "docs/validation.md",
+        "experiments/am.md",
+        "experiments/fm.md",
+        "experiments/noise.md",
+        "results/README.md",
+        "results/historical/provenance.json",
+        "results/historical/snr_validation.csv",
+        "results/historical/welch_spectrum.csv",
+        "results/synthetic_baseline.json"
+      ],
+      "license_notices_and_texts": [
+        "LICENSE",
+        "licenses/GPL-3.0.txt",
+        "licenses/CC-BY-4.0.txt"
+      ]
+    },
+    "technical_readiness": "Ready as a numerically reproducible candidate on the validated runtime, with documented exact-equality failures. Public publication remains blocked."
+  }
+}
